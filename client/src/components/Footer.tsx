@@ -1,12 +1,12 @@
 import React from "react";
-import { MapPin, Phone, Clock, FileText, Shield } from "lucide-react";
+import { Phone, Clock, FileText, Shield } from "lucide-react";
 import { COMPANY_CONFIG } from "../config/company";
 
 export const Footer: React.FC = () => {
   return (
     <footer className="border-t-2 border-[#FFC400] bg-black text-zinc-300 text-xs sm:text-sm">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Coluna 1: Empresa */}
           <div>
             <h3 className="text-[#FFC400] font-black text-lg mb-3 uppercase">
@@ -36,22 +36,7 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Coluna 3: Base Operacional */}
-          <div>
-            <h4 className="text-white font-black text-sm mb-3">Base Principal</h4>
-            <div className="flex items-start gap-2 text-xs">
-              <MapPin className="h-4 w-4 text-[#FFC400] shrink-0 mt-0.5" />
-              <span>
-                {COMPANY_CONFIG.address.street}, {COMPANY_CONFIG.address.neighborhood}
-                <br />
-                {COMPANY_CONFIG.address.city} - {COMPANY_CONFIG.address.state}
-                <br />
-                CEP: {COMPANY_CONFIG.address.zipCode}
-              </span>
-            </div>
-          </div>
-
-          {/* Coluna 4: Cobertura */}
+          {/* Coluna 3: Cobertura */}
           <div>
             <h4 className="text-white font-black text-sm mb-3">Principais Regiões</h4>
             <ul className="space-y-1 text-xs">
