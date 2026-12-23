@@ -19,10 +19,12 @@ export const COMPANY_CONFIG = {
   googleReviewUrl: "https://search.google.com/local/writereview?placeid=SEU_PLACE_ID_AQUI",
   etaMinutes: "20 a 30", // Tempo médio de chegada
   coverageAreas: [
-    "São Paulo Capital (Centro, Zonas Sul, Norte, Leste, Oeste)",
-    "Marginal Pinheiros e Marginal Tietê",
-    "Rodovias: Anhanguera, Bandeirantes, Castelo Branco, Imigrantes e Anchieta",
-    "Rodoanel Mário Covas (Trechos Sul, Oeste, Leste)",
-    "Grande São Paulo e ABC Paulista (Santo André, São Bernardo, São Caetano)"
+    "Tijucas",
+    "Canelinha",
+    "São João Batista",
+    "Biguaçu",
+    "São José",
+    "Palhoça",
+    "Florianópolis"
   ]
 } as const;
