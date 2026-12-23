@@ -4,52 +4,31 @@ import { FleetVehicle } from "../types";
 const FLEET_DATA: FleetVehicle[] = [
   {
     id: "1",
-    title: "Guincho Plataforma Hidráulica",
-    category: "Plataforma Hidráulica",
-    imageUrl: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=80",
-    altText: "Caminhão guincho plataforma resgatando veículo de passeio",
-  },
-  {
-    id: "2",
-    title: "Resgate de Veículos Pesados",
-    category: "Pesados",
-    imageUrl: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80",
-    altText: "Guincho pesado para caminhões e ônibus em rodovia",
-  },
-  {
-    id: "3",
     title: "Sistema Asa Delta para Subsolos",
     category: "Subsolo",
     imageUrl: "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=800&q=80",
-    altText: "Guincho especial com altura rebaixada para garagens e subsolos",
+    altText: "Reboque especial com altura rebaixada para garagens e subsolos",
   },
   {
-    id: "4",
+    id: "2",
     title: "Transporte de Motos e Triciclos",
-    category: "Plataforma Hidráulica",
+    category: "Motos",
     imageUrl: "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=800&q=80",
-    altText: "Resgate e fixação profissional para motocicletas em plataforma",
+    altText: "Resgate e fixação profissional para motocicletas",
   },
   {
-    id: "5",
+    id: "3",
     title: "Socorro Rápido em Rodovia",
-    category: "Plataforma Hidráulica",
+    category: "Veículos Leves",
     imageUrl: "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80",
-    altText: "Atendimento imediato em acostamento de rodovia",
-  },
-  {
-    id: "6",
-    title: "Frotas e Utilitários Leves (Vans/Pickups)",
-    category: "Pesados",
-    imageUrl: "https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=800&q=80",
-    altText: "Transporte de vans e veículos comerciais de carga",
+    altText: "Atendimento imediato para carros em acostamento de rodovia e vias urbanas",
   },
 ];
 
 export const Gallery: React.FC = () => {
   const [activeFilter, setActiveFilter] = useState<string>("Todos");
 
-  const categories = ["Todos", "Plataforma Hidráulica", "Pesados", "Subsolo"];
+  const categories = ["Todos", "Veículos Leves", "Motos", "Subsolo"];
 
   const filteredFleet =
     activeFilter === "Todos"
@@ -61,13 +40,13 @@ export const Gallery: React.FC = () => {
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-8">
         <div>
           <span className="text-xs font-black uppercase tracking-wider text-[#FFC400]">
-            Equipamentos de Ponta
+            Atendimento Ágil
           </span>
           <h2 className="mt-1 text-2xl sm:text-3xl font-black text-white">
             Nossa Frota e Tipos de Resgate
           </h2>
           <p className="mt-2 text-sm text-zinc-300">
-            Caminhões novos equipados com cintas soft touch que preservam as rodas e suspensão.
+            Equipamentos modernos com cintas soft touch que preservam as rodas e a suspensão do seu veículo.
           </p>
         </div>
 

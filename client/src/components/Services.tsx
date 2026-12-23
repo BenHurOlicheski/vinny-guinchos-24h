@@ -1,5 +1,5 @@
 import React from "react";
-import { Truck, BatteryCharging, Wrench, Fuel, Shield, Car } from "lucide-react";
+import { BatteryCharging, Wrench, Fuel, Car } from "lucide-react";
 import { useEmergencyModal } from "../context/EmergencyModalContext";
 
 export const Services: React.FC = () => {
@@ -7,22 +7,10 @@ export const Services: React.FC = () => {
 
   const services = [
     {
-      icon: Truck,
-      title: "Guincho Plataforma Hidráulica",
-      desc: "Transporte seguro e sem arranhões para carros esportivos, rebaixados, sedans e SUVs.",
-      badge: "Mais Solicitado",
-    },
-    {
       icon: Car,
-      title: "Asa Delta para Subsolo",
-      desc: "Veículos compactos com altura reduzida para resgates em garagens subterrâneas e shoppings.",
-      badge: "Acesso Difícil",
-    },
-    {
-      icon: Shield,
-      title: "Guincho Pesado",
-      desc: "Capacidade para caminhões, cavalos mecânicos, ônibus, micro-ônibus e maquinário agrícola.",
-      badge: "Carga Pesada",
+      title: "Asa Delta / Reboque Leve",
+      desc: "Atendimento ágil para carros e motos, inclusive em garagens subterrâneas e acessos difíceis.",
+      badge: "Mais Solicitado",
     },
     {
       icon: BatteryCharging,
@@ -33,7 +21,7 @@ export const Services: React.FC = () => {
     {
       icon: Wrench,
       title: "Troca de Pneu no Local",
-      desc: "Substituição emergencial de pneus furados com chaves pneumáticas e macacos hidráulicos.",
+      desc: "Substituição emergencial de pneus furados com ferramentas adequadas para você seguir viagem.",
       badge: "24 Horas",
     },
     {
@@ -54,11 +42,11 @@ export const Services: React.FC = () => {
           Soluções Completas para Qualquer Situação
         </h2>
         <p className="mt-2 text-sm text-zinc-300">
-          Equipe técnica preparada para socorro imediato com os equipamentos mais modernos do mercado.
+          Equipe preparada para socorro imediato de veículos leves e motos com agilidade e segurança.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         {services.map((item, idx) => {
           const Icon = item.icon;
           return (

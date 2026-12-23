@@ -24,8 +24,8 @@ export const Hero: React.FC = () => {
         </h1>
 
         <p className="mx-auto mt-4 max-w-2xl text-base text-zinc-200 sm:text-lg font-medium">
-          Atendimento emergencial para carros, motos, vans, utilitários e caminhões. Plataforma moderna,
-          motoristas credenciados e pagamento no cartão ou Pix.
+          Atendimento emergencial para carros, motos e utilitários leves. Socorro rápido,
+          motorista credenciado e pagamento facilitado no cartão ou Pix.
         </p>
 
         {/* CTAs de Emergência Principais */}

@@ -13,8 +13,7 @@ export const Footer: React.FC = () => {
               {COMPANY_CONFIG.name}
             </h3>
             <p className="text-xs leading-relaxed text-zinc-300">
-              Empresa homologada com ampla experiência em resgate automotivo, transporte de
-              máquinas, veículos leves e pesados em vias urbanas e rodovias.
+              Auto socorro especializado no resgate rápido e seguro de carros, motos e utilitários leves em vias urbanas e rodovias.
             </p>
             <div className="mt-4 flex items-center gap-2 text-[#FFC400] text-xs font-bold">
               <Shield className="h-4 w-4" />

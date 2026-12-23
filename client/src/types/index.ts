@@ -24,7 +24,7 @@ export interface ServiceItem {
 export interface FleetVehicle {
   id: string;
   title: string;
-  category: "Plataforma Hidráulica" | "Pesados" | "Asa Delta" | "Subsolo";
+  category: "Veículos Leves" | "Motos" | "Subsolo";
   imageUrl: string;
   altText: string;
 }
